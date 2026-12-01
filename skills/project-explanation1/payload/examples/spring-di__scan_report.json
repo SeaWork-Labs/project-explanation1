@@ -1,0 +1,198 @@
+{
+  "path": "C:\\Users\\27110\\SeaWork\\2026-09-09-10-49-08\\_sd\\spring-di-demo",
+  "project_types": [
+    "maven"
+  ],
+  "build_files": [
+    "pom.xml"
+  ],
+  "main_language": "java",
+  "code_stats": {
+    "java": {
+      "files": 9,
+      "lines": 254
+    }
+  },
+  "total_files": 11,
+  "top_dirs": [
+    {
+      "dir": "src\\main\\java\\com\\example\\di\\client",
+      "code_files": 3
+    },
+    {
+      "dir": "src\\main\\java\\com\\example\\di\\service",
+      "code_files": 3
+    },
+    {
+      "dir": "src\\main\\java\\com\\example\\di",
+      "code_files": 1
+    },
+    {
+      "dir": "src\\main\\java\\com\\example\\di\\config",
+      "code_files": 1
+    },
+    {
+      "dir": "src\\main\\java\\com\\example\\di\\controller",
+      "code_files": 1
+    }
+  ],
+  "dependencies": [
+    {
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-web",
+      "version": "",
+      "scope": "compile",
+      "source": "pom.xml"
+    },
+    {
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-validation",
+      "version": "",
+      "scope": "compile",
+      "source": "pom.xml"
+    },
+    {
+      "group": "org.projectlombok",
+      "artifact": "lombok",
+      "version": "1.18.32",
+      "scope": "provided",
+      "source": "pom.xml"
+    },
+    {
+      "group": "org.springframework.boot",
+      "artifact": "spring-boot-starter-test",
+      "version": "",
+      "scope": "test",
+      "source": "pom.xml"
+    },
+    {
+      "group": "parent",
+      "artifact": "org.springframework.boot:spring-boot-starter-parent:3.2.5",
+      "version": "",
+      "scope": "parent",
+      "source": "pom.xml"
+    }
+  ],
+  "dependency_count": 5,
+  "entry_points": [
+    {
+      "file": "src\\main\\java\\com\\example\\di\\DemoApplication.java",
+      "line": 14,
+      "symbol": "DemoApplication",
+      "kind": "spring-boot",
+      "annotations": [
+        "SpringBootApplication"
+      ]
+    }
+  ],
+  "config_files": [
+    "pom.xml",
+    "src\\main\\resources\\application.yml"
+  ],
+  "frameworks": [
+    "spring-boot"
+  ],
+  "spring": {
+    "annotation_counts": {
+      "Service": 5,
+      "Autowired": 2,
+      "SpringBootApplication": 1,
+      "Primary": 1,
+      "Configuration": 1,
+      "Bean": 1,
+      "RestController": 1,
+      "RequestMapping": 1,
+      "GetMapping": 1,
+      "Value": 1,
+      "Qualifier": 1
+    },
+    "injection": {
+      "field": 1,
+      "constructor": 2,
+      "setter": 1
+    },
+    "injection_detail": {
+      "field": [
+        {
+          "file": "src\\main\\java\\com\\example\\di\\service\\OrderService.java",
+          "line": 18,
+          "annotation": "@Autowired",
+          "type": "PayClient",
+          "name": "payClient"
+        }
+      ],
+      "constructor": [
+        {
+          "file": "src\\main\\java\\com\\example\\di\\controller\\OrderController.java",
+          "line": 21,
+          "annotation": "(implicit 单构造器自动注入)",
+          "params": "OrderService orderService,\n                           ReportService re"
+        },
+        {
+          "file": "src\\main\\java\\com\\example\\di\\service\\ReportService.java",
+          "line": 12,
+          "annotation": "(implicit 单构造器自动注入)",
+          "params": "@Qualifier(\"smsPayClient\") PayClient payClient"
+        }
+      ],
+      "setter": [
+        {
+          "file": "src\\main\\java\\com\\example\\di\\service\\NotifyService.java",
+          "line": 27,
+          "annotation": "@Autowired"
+        }
+      ]
+    },
+    "bean_count": 7,
+    "beans": [
+      {
+        "file": "src\\main\\java\\com\\example\\di\\client\\MockPayClient.java",
+        "line": 11,
+        "stereotype": "@Service",
+        "name": "MockPayClient"
+      },
+      {
+        "file": "src\\main\\java\\com\\example\\di\\client\\SmsPayClient.java",
+        "line": 11,
+        "stereotype": "@Service",
+        "name": "SmsPayClient"
+      },
+      {
+        "file": "src\\main\\java\\com\\example\\di\\config\\AppConfig.java",
+        "line": 22,
+        "stereotype": "@Bean",
+        "name": "clock"
+      },
+      {
+        "file": "src\\main\\java\\com\\example\\di\\controller\\OrderController.java",
+        "line": 17,
+        "stereotype": "@RestController",
+        "name": "OrderController"
+      },
+      {
+        "file": "src\\main\\java\\com\\example\\di\\service\\NotifyService.java",
+        "line": 15,
+        "stereotype": "@Service",
+        "name": "NotifyService"
+      },
+      {
+        "file": "src\\main\\java\\com\\example\\di\\service\\OrderService.java",
+        "line": 15,
+        "stereotype": "@Service",
+        "name": "OrderService"
+      },
+      {
+        "file": "src\\main\\java\\com\\example\\di\\service\\ReportService.java",
+        "line": 18,
+        "stereotype": "@Service",
+        "name": "ReportService"
+      }
+    ],
+    "config_classes": [
+      {
+        "file": "src\\main\\java\\com\\example\\di\\config\\AppConfig.java",
+        "line": 15
+      }
+    ]
+  }
+}

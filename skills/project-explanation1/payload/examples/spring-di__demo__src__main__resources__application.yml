@@ -1,0 +1,11 @@
+server:
+  port: 8080
+
+# 自定义配置：NotifyService 的 @Value 会读取这里
+notify:
+  endpoint: http://localhost:9000/hook
+
+spring:
+  main:
+    # 关掉启动横幅，便于在 CI 日志里比对输出
+    banner-mode: off
